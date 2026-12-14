@@ -10,6 +10,24 @@ Morphe patch bundle for **MuseScore: sheet music** (`com.musescore.playerlite`).
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
+> **[v1.0.0](https://github.com/Okazakee/musescore-morphe-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;2 patches total
+<details open>
+<summary>📦 MuseScore: sheet music&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 2.14.61 |
+| :---: |
+| Verified 2026-12-14 · vc2701843 · XAPK arm64-v8a |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Bypass PairIP](#bypass-pairip) | Skips the PairIP app-signature and Play licensing checks so a re-signed APK can start. |  |
+| [Unlock Pro](#unlock-pro) | Grants Pro/PRO+ locally at launch through the app's own devSubscription launch argument. |  |
+
+</details>
+
 <!-- PATCHES_END -->
 
 ## Compatibility
